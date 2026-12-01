@@ -1,0 +1,12 @@
+# Two further independent applications consume the same lexer index
+
+The Pygments helper that RepoDisco selected after seeing Rich ran in two more projects, Sphinx and nbconvert. Each built the index once per fresh process. Both preserved every original assertion. The fully registered five-project recruitment screen qualified no workload. These two cases qualified in a separate environment analysis. Sphinx still denied the installed urllib3 library's IPv6 loopback availability probe and recorded it with its exact caller. nbconvert loaded an authenticated version of its declared Bleach dependency. Python-Markdown's version-gated assertions remained incompatible with Pygments 2.18.0.
+
+| Held-out application | Original tests preserved | What used the new value | Original → patched attributable Python lines |
+| --- | ---: | --- | ---: |
+| Sphinx 7.3.7 | 5/5 | A real request for PHP returned the PHP lexer. Changing its built-in mapping to select plain text made the original lexer-options test fail in both repetitions. | 65,477 → 89,574 (+36.80%) |
+| nbconvert 7.16.4 | 4/4 | A real request for Ruby returned the Ruby lexer. Changing its built-in mapping to select plain text made the existing HTML highlighting test fail in both repetitions. | 99,135 → 121,928 (+22.99%) |
+
+The library-only RTF change received zero compiled calls in either project. A first control targeted the Python alias alone and preserved every assertion in both applications. A second, preregistered diagnostic reassigned all recognized built-in aliases to valid contrasting lexer rows and recorded the results at the real application call sites. Ordinary PHP and Ruby text lost their expected lexer behavior. In each project, the control that copied the same values preserved the exact original outputs twice, while both contrasting-value replays failed the same single case.
+
+Together with the original PyMdown Extensions result, three independently maintained applications have now demonstrated value dependence on the same unchanged Pygments addition. This is a replication across consumers of one library. The original longer application saved 5.64% in attributable line events and 3.22% across its 69 lookups in Python bytecodes. The two shorter workloads each incurred additional attributable work. Performance depends on the mix of requests and the cost of building the index. End-to-end time was measured only in the original PyMdown Extensions cohort. [Original timing measurements](../../pygments-cost/RESULTS.md)

@@ -1,0 +1,7 @@
+# The agent's pandas contract distinguishes the actual released rule
+
+The released pandas helper checks the exclusive stop as well as the start when deciding whether a nonempty range fits. Over the 4,860 frozen inputs, our integer expression for this released rule agreed with pandas on every accept/reject decision. The agent's original Dafny source verified at both solver settings. The release rule verified under a one-sided contract: whenever it accepts, all members fit. Dafny rejected it under the agent's stronger requirement that it also accept every fitting range. At both settings the single failed batch pointed specifically to that completeness direction.
+
+Four concrete witness methods verified under both settings. For uint8, both ascending and descending full-domain ranges fit, as do 252 and 255 from a stride-three range ending before 258. The released rule rejects all three; the candidate accepts them. Both reject the range containing 254, 255 and 256. The original witness harness used a reserved local name and failed at the parser. Renaming that identifier was the only change in its successful replay. [Actual pandas observations](../RESULTS.md)
+
+The quantified proof applies to the model's mathematical helper. Agreement with the real released Python check is measured on the stated finite grid. This case uses a shipped algorithm and an agent-chosen contract, providing an independent example alongside the deliberately introduced fault studies.

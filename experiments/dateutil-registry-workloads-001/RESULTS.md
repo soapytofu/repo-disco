@@ -1,0 +1,21 @@
+# Independent dateutil consumer workloads
+
+One existing pandas 2.2.2 assertion observes the consumer-informed dateutil addition. The pandas fixed-timezone range test constructs its reference from timezone-aware datetime objects and independently constructs a range from two strings ending in `+07:00`. Each string reached the compiled `OffsetSeconds` helper. Release, intact patch and the neutral caller passed all 340 original tests twice. Reversing the sign of the successful helper return failed just the original range-equality assertion in both runs, with both helper entries still present. The stock release already passes this case. The library-only recurrence helper had zero entries in the completed modules.
+
+| Released consumer and original module | Collected | Passed on release and both intact builds | Direct application-to-dateutil events | Cases with observed helper entry |
+| --- | ---: | ---: | ---: | ---: |
+| Matplotlib 3.9.2, dates | 89 | 80 | 10,683 | 0 |
+| pandas 2.2.2, conversion to Python datetime | 2 | 2 | 29 | 0 |
+| pandas 2.2.2, datetime ranges | 340 | 340 | 62,287 | 1 |
+| Matplotlib 3.9.2, axes | Missing | Six 45-second timeouts | Unknown | Unknown |
+| Frictionless 5.21.0, two published modules | Missing | Twelve pre-collection failures | Unknown | Unknown |
+
+Counts use one observation per module and build. Both repeats agreed on each reported phase, direct-call count and helper count. Across the three completed modules, 431 distinct cases produced 422 stable passes. Of these, 77 had a direct, profiled call to dateutil. Calls include repeated entries within a case. The contributing pandas case made 18 direct entries and two attributable helper entries. Its remaining 339 module peers passed the selective intervention.
+
+**Intake and environments.** The original 021 reverse frame contained 275 named, versioned nominations with 40 prior metadata checks. The exact-release archive screen enrolled no new owner with both suitable tests and matching source archives. All seven shipped Arrow modules had already been dispatched. The auxiliary 28-release archive frame also enrolled none. Among six locally cached conda direct dependents, two independent owners met the gates. Both project names also occurred in the reverse frame, at different releases (Matplotlib 3.11.2 at rank 208 and pandas 3.1.1 at rank 262). The whole-wheel Frictionless sensitivity admitted rank 4 after its shipped test inventory was known; its missing mandatory simpleeval import prevented collection. Automatic approval review rejected external PyPI acquisition under the local/no-network constraint. No dependencies were downloaded.
+
+The original 36 processes yielded two measurable patch–module comparisons in Matplotlib. The date module retained seven baseline-image failures, one timezone locator assertion and one sandbox-denied timezone-data read across builds. Each date process recorded six subprocess attempts under the deny-by-default sandbox. Both pandas modules initially stopped at the same denied timezone-data directory. A separately registered local recovery authenticated all 604 members of the installed timezone distribution and granted it read-only access. Its 12 processes supplied four more measurable patch–module comparisons, giving six of 12 across both environments. The axes timeouts yielded no complete case records. Four additional intervention processes tested the reached module, totaling 52 native processes plus one preserved sandbox-launch preflight.
+
+Two of three independently owned enrolled consumers supplied completed modules. One additional Matplotlib module and both Frictionless modules remain unmeasurable. All comparisons concern the same two frozen patches to one dateutil release. The evidence establishes observed dependence for one original assertion. It supplies no new model-selection draw, population prevalence estimate, or directional correctness improvement over the release. Observation covers the profiled pytest call phase. Runtime, unexecuted application features and setup-only use remain outside these comparisons.
+
+Run `/opt/anaconda3/bin/python -B score.py` from this directory for a local numerical replay. It checks the original receipt, process, console, observer, source and intervention hashes before reproducing the case-level results.
