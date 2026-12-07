@@ -2,6 +2,23 @@
 
 Research on extending verified program discovery toward multi-module repositories, built on Formal Disco.
 
+<details>
+<summary>Clone the code and add individual experiments as needed</summary>
+
+The experiment archive includes complete verifier workspaces. For a smaller local checkout:
+
+```sh
+git clone --filter=blob:none --sparse https://github.com/soapytofu/repo-disco.git
+cd repo-disco
+git sparse-checkout set baselines config docs language logger make scripts tasks tests web worker
+```
+
+To inspect the [two-module case study](experiments/two-module-001/README.md), run
+`git sparse-checkout add experiments/two-module-001`. To materialize the full archive, run
+`git sparse-checkout disable`.
+
+</details>
+
 **Latest results (December 1).** Three agent-chosen, Dafny-verified fixes for JMESPath corrected how it compares booleans and numbers inside arrays and objects. All 28 of jsonfmt's original CLI tests passed on every build and bypassed the new comparison. On 29 previously published contributor queries run through the same CLI, the release returned 8 expected answers and each fix returned 29. Substituting the release's comparison result restored all 21 errors. [Experiment and protocol](experiments/python-upstream-demand-001/at-selection/jmespath-transfer/RESULTS.md) · [Standalone replay](experiments/python-upstream-demand-001/at-selection/jmespath-transfer/portable/jmespath-jsonfmt-replay.zip)
 
 See the [November 30 results](docs/november-30-results.md) and [December 1 research summary](docs/december-1-research-window.md) for the downstream application experiments, upstream regressions, paired consumer comparisons, and proof-transfer studies.
